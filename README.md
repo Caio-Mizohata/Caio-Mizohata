@@ -31,12 +31,24 @@ Focado no desenvolvimento de **sistemas web**, **sites institucionais** e **port
 * **Tecnologias:** `Node.js` • `TypeScript` • `Express` • `React 18` • `MongoDB` • `Docker Compose`
 * 🔗 [Acessar Repositório](https://github.com/Caio-Mizohata/Pass_Safer)
 
+##
+
+### 📌 [Controle de Gastos (Notion)](https://github.com/Caio-Mizohata/Controle-Gastos-Notion)
+> *Aplicação Web e Desktop de gerenciamento de finanças pessoais com integração ao Notion*
+
+* **O que faz:** Centraliza receitas, despesas, empréstimos e categorias em um dashboard com gráficos interativos e navegação mensal, importando transações de uma base do Notion e enviando de volta, opcionalmente, as alterações feitas no app
+* **Destaques:** API organizada em Vertical Slice Architecture; Fila de envio ao Notion com resolução de conflitos; Hash Argon2id para senhas e token do Notion cifrado no banco; App desktop para Windows, macOS e Linux com releases automatizadas via GitHub Actions
+* **Tecnologias:** `C#` • `.NET 11` • `Dapper` • `PostgreSQL` • `Angular 22` • `Tailwind CSS` • `Electron`
+* 🔗 [Acessar Repositório](https://github.com/Caio-Mizohata/Controle-Gastos-Notion)
+
 ---
 
 ## 🛠️ **Tecnologias & Ferramentas**
 
 ![TypeScript](https://skillicons.dev/icons?i=ts)
 ![Python](https://skillicons.dev/icons?i=py)
+![C#](https://skillicons.dev/icons?i=cs)
+![.NET](https://skillicons.dev/icons?i=dotnet)
 ![HTML5](https://skillicons.dev/icons?i=html)
 ![CSS3](https://skillicons.dev/icons?i=css)
 ![Node.js](https://skillicons.dev/icons?i=nodejs)
@@ -50,6 +62,8 @@ Focado no desenvolvimento de **sistemas web**, **sites institucionais** e **port
 ![GitHub](https://skillicons.dev/icons?i=github)
 ![Docker](https://skillicons.dev/icons?i=docker)
 ![VS Code](https://skillicons.dev/icons?i=vscode)
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/claude-color.svg" alt="Claude" width="48" height="48" />
+<img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.107.0/icons/antigravity-color.svg" alt="Antigravity" width="48" height="48" />
 
 ---
 
